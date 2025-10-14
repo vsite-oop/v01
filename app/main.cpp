@@ -6,4 +6,10 @@
 
 int main()
 {
+	int n;
+	std::cout << "Enter an integer: ";
+	std::cin >> n;
+	std::cout << "Hex: " << vsite::oop::v1::to_hex(n) << std::endl;
+	vsite::oop::v1::mult_table(n, std::cout);
+
 }
