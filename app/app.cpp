@@ -18,7 +18,6 @@ namespace vsite::oop::v1
 	void mult_table(int n, std::ostream& ss) {
 		// testiranje za 0 ili >20, u testu nemaju - brojevi 
 		if (n == 0 || n > 20) {
-			ss << "";
 			return;
 		}
 
